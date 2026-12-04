@@ -1,0 +1,1 @@
+'From MIT Squeak 0.9.4 (June 1, 2003) [No updates present.] on 4 December 2026 at 5:07:17 pm'!!ScriptableScratchMorph methodsFor: 'sound ops' stamp: 'kl 4/2/2026 13:41'!soundAttrib: s	s = 'volume' ifTrue: [^ self volume].	s = 'balance' ifTrue: [^ self balance].	s = 'tempo' ifTrue: [^ self tempo].	^ 0! !
