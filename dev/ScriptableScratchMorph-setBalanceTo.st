@@ -1,1 +1,0 @@
-'From MIT Squeak 0.9.4 (June 1, 2003) [No updates present.] on 4 December 2026 at 5:07:39 pm'!!ScriptableScratchMorph methodsFor: 'sound ops' stamp: 'k.l. 2/10/2026 20:51'!setBalanceTo: aNumber	isClone _ aNumber within: 0 and: 100.	media do: [:snd |		snd isSound ifTrue: [snd balance: isClone]].! !
